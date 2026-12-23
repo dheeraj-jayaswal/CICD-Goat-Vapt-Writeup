@@ -1,6 +1,6 @@
 # OWASP Top 10 CI/CD Security Risks — Reference
 
-Provided as a standalone reference, since every finding in this repo is mapped against it. This is the [OWASP Top 10 CI/CD Security Risks (2023)](https://owasp.org/www-project-top-10-ci-cd-security-risks/) list — worth memorizing given how frequently CI/CD security comes up in AppSec/DevSecOps discussions and interviews.
+Provided as a standalone reference, since every finding in this repo is mapped against it. This is the [OWASP Top 10 CI/CD Security Risks (2022)](https://owasp.org/www-project-top-10-ci-cd-security-risks/) list — worth memorizing given how frequently CI/CD security comes up in AppSec/DevSecOps discussions and interviews.
 
 | Code | Risk | One-line description | Findings in this repo |
 |---|---|---|---|
