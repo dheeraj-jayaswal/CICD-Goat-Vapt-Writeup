@@ -34,7 +34,7 @@ All commands referenced throughout this repository were executed against the tes
 
 ## Executive Summary
 
-This assessment identified multiple fully validated **CRITICAL**-severity vulnerabilities in the CICD-Goat lab's Jenkins/Gitea/GitLab CI/CD toolchain, each independently exploited end-to-end with working proof-of-concept exploits. Findings map directly to distinct categories in the [OWASP Top 10 CI/CD Security Risks (2023)](./02-owasp-top10-cicd-mapping.md), making this environment a strong practical reference for each vulnerability class.
+This assessment identified multiple fully validated **CRITICAL**-severity vulnerabilities in the CICD-Goat lab's Jenkins/Gitea/GitLab CI/CD toolchain, each independently exploited end-to-end with working proof-of-concept exploits. Findings map directly to distinct categories in the [OWASP Top 10 CI/CD Security Risks (2022)](./02-owasp-top10-cicd-mapping.md), making this environment a strong practical reference for each vulnerability class.
 
 See the [results table in the main README](../README.md#results-at-a-glance) for the full findings list, and [`ctfd/challenge-cross-reference.md`](../ctfd/challenge-cross-reference.md) for how findings map to CICD-Goat's own scored challenges.
 

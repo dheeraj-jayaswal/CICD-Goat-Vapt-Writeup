@@ -166,7 +166,7 @@ Every file below is directly linked — the folder tree just shows how they're o
 
 ## About OWASP Top 10 CI/CD Security Risks
 
-Every finding here is mapped against the [OWASP Top 10 CI/CD Security Risks (2023)](https://owasp.org/www-project-top-10-ci-cd-security-risks/) — a full reference table (CICD-SEC-1 through CICD-SEC-10) lives in [`docs/02-owasp-top10-cicd-mapping.md`](./docs/02-owasp-top10-cicd-mapping.md), since it's referenced constantly throughout the individual findings.
+Every finding here is mapped against the [OWASP Top 10 CI/CD Security Risks (2022)](https://owasp.org/www-project-top-10-ci-cd-security-risks/) — a full reference table (CICD-SEC-1 through CICD-SEC-10) lives in [`docs/02-owasp-top10-cicd-mapping.md`](./docs/02-owasp-top10-cicd-mapping.md), since it's referenced constantly throughout the individual findings.
 
 ## Disclaimer
 
